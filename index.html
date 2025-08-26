@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Danielflix</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #000;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #fff;
+    }
+
+    header {
+      padding: 20px 40px;
+      background-color: #000;
+      display: flex;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 32px;
+      font-weight: bold;
+      color: #e50914;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .section-title {
+      font-size: 24px;
+      margin: 30px 40px 10px;
+    }
+
+    .movie-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+      gap: 20px;
+      padding: 0 40px 40px;
+    }
+
+    .movie {
+      background-color: #111;
+      border-radius: 6px;
+      overflow: hidden;
+      transition: transform 0.3s;
+      cursor: pointer;
+    }
+
+    .movie:hover {
+      transform: scale(1.05);
+    }
+
+    .movie img {
+      width: 100%;
+      display: block;
+    }
+
+    .movie-title {
+      padding: 10px;
+      font-size: 14px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">Danielflix</div>
+  </header>
+
+  <h2 class="section-title">Filmes Recomendados</h2>
+
+  <div class="movie-grid">
+    <!-- Filmes aleatórios -->
+    <div class="movie">
+      <img src="https://picsum.photos/200/300?random=1" alt="Filme 1">
+      <div class="movie-title">Filme 1</div>
+    </div>
+    <div class="movie">
+      <img src="https://picsum.photos/200/300?random=2" alt="Filme 2">
+      <div class="movie-title">Filme 2</div>
+    </div>
+    <div class="movie">
+      <img src="https://picsum.photos/200/300?random=3" alt="Filme 3">
+      <div class="movie-title">Filme 3</div>
+    </div>
+    <div class="movie">
+      <img src="https://picsum.photos/200/300?random=4" alt="Filme 4">
+      <div class="movie-title">Filme 4</div>
+    </div>
+    <div class="movie">
+      <img src="https://picsum.photos/200/300?random=5" alt="Filme 5">
+      <div class="movie-title">Filme 5</div>
+    </div>
+    <div class="movie">
+      <img src="https://picsum.photos/200/300?random=6" alt="Filme 6">
+      <div class="movie-title">Filme 6</div>
+    </div>
+    <div class="movie">
+      <img src="https://picsum.photos/200/300?random=7" alt="Filme 7">
+      <div class="movie-title">Filme 7</div>
+    </div>
+    <div class="movie">
+      <img src="https://picsum.photos/200/300?random=8" alt="Filme 8">
+      <div class="movie-title">Filme 8</div>
+    </div>
+    <div class="movie">
+      <img src="https://picsum.photos/200/300?random=9" alt="Filme 9">
+      <div class="movie-title">Filme 9</div>
+    </div>
+    <div class="movie">
+      <img src="https://picsum.photos/200/300?random=10" alt="Filme 10">
+      <div class="movie-title">Filme 10</div>
+    </div>
+  </div>
+
+</body>
+</html>
